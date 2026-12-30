@@ -6,7 +6,7 @@ import {
   ArrowUpRight, Wifi, Droplets, CarFront, Leaf,
   Menu, X
 } from 'lucide-react'
-import "../../assets/models/index.css";
+import "./index.css";
 
 const navigation = [
   { name: 'Dashboard', icon: LayoutDashboard },
